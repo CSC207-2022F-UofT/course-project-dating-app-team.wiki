@@ -1,6 +1,13 @@
 # Here we will show some manuscripts about how we combine art design our web. 
-Web art design plays a very important role in web app development, it is not only a procedure of 'artwork', but complements the web function design. We could explore more functions we can add during the time we do the web artwork.
-This art design is initiated by out teammate Bruce and Mike, intending to provide the user with a comfortable user experience.
+Web art design plays a very important role in web app development, it is not only a procedure of 'artwork', but complements the web function design. 
+We could explore more functions we can add during the time we do the web artwork.
+
+***
+
+Our art design mainly proceeds on PowerPoint, we will transfer these manuscripts from PowerPoint to HTML and realize by CSS. This art design is initiated by our teammates Bruce and Mike, intending to provide the user with a comfortable user experience.
+
+***
+
 * Post design (only when the user send the message)
 ![This is the initial post design](https://github.com/CSC207-2022F-UofT/course-project-dating-app-team/blob/servletEnvironment/images/Art%20design/postDesign1.jpg)
 * Post design (when pictures included)

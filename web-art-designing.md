@@ -5,3 +5,5 @@ This art design is initiated by BruceLiu and MikeXu, intending to provide the us
 ![This is the initial post design](https://github.com/CSC207-2022F-UofT/course-project-dating-app-team/blob/servletEnvironment/images/Art%20design/postDesign1.jpg)
 * Post design (when pictures included)
 ![This design shows how user add pictures](https://github.com/CSC207-2022F-UofT/course-project-dating-app-team/blob/servletEnvironment/images/Art%20design/postdesign2.jpg)
+* Here, we show how we explore the new function---"delete post", during the time we do the art design
+![This is example of how we explore new functions when we do the art work](https://github.com/CSC207-2022F-UofT/course-project-dating-app-team/blob/servletEnvironment/images/Art%20design/postdesign3.jpg)

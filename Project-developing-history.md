@@ -1,1 +1,0 @@
-Here we introduce how our project was developed and outline the timeline we developed this app. 

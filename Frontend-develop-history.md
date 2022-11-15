@@ -5,7 +5,7 @@ Our initial thought is to design a static web page, it is easy to realize a bril
 
 ***
 
-### Achieve the frontend and bankend connections--/Servlet
+### Achieve the frontend and backend connections--/Servlet
 The following question then emerged after we decided to write web page ourselves. If we choose to write the web page, how can we connect our web page to the backend? It wasn't easy as what plugins did.
 
 ***
